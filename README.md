@@ -4,4 +4,4 @@ my first web game
 -html
 -css
 -javascript
-[play tic-tae-toe](https://github.com/anitaborkhade-source/tic-tac-toe/edit/main/README.md)
+[play tic-tae-toe](https://github.com/anitaborkhade-source/tic-tac-toe/edit/main/README.md/)
